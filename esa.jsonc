@@ -1,6 +1,7 @@
 {
   "name": "vite-vue-template",
   "installCommand": "npm install",
+  "entry": "/index.js",
   "assets": {
     "directory": "./dist",
     "notFoundStrategy": "singlePageApplication"
